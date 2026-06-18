@@ -2,7 +2,7 @@
 
 ## GitHub Repository
 
-https://github.com/your-account/your-repository
+https://github.com/hank07820125-alt/student-management-system
 
 ## 專案說明
 
